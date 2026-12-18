@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
+task1-chat/data/
+task1-chat/logs/
+task1-chat/downloads/
+*.part
