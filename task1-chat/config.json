@@ -1,0 +1,15 @@
+{
+  "server_host": "0.0.0.0",
+  "client_host": "127.0.0.1",
+  "port": 5000,
+  "max_connections": 50,
+  "max_message_bytes": 262144,
+  "max_file_bytes": 20971520,
+  "file_chunk_bytes": 32768,
+  "default_rooms": ["general", "random"],
+  "database_file": "data/chat.db",
+  "download_dir": "downloads",
+  "log_dir": "logs",
+  "log_level": "INFO",
+  "socket_timeout_seconds": 300
+}
